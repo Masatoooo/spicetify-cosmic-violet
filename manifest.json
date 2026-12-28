@@ -1,0 +1,26 @@
+{
+  "name": "Cosmic Violet",
+  "description": "A violet night sky with drifting stars and comets, glowing synced lyrics, and an avatar you can choose, replace with your own image, or turn off.",
+  "preview": "preview.jpg",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "include": [
+    "https://cdn.jsdelivr.net/gh/Masatoooo/spicetify-cosmic-violet@main/theme.js"
+  ],
+  "branch": "main",
+  "authors": [
+    {
+      "name": "Masatoooo",
+      "url": "https://github.com/Masatoooo"
+    }
+  ],
+  "tags": [
+    "dark",
+    "violet",
+    "space",
+    "animated",
+    "lyrics",
+    "avatar"
+  ]
+}
